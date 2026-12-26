@@ -1,0 +1,5 @@
+*.part* -text
+static-data/cp33/*.gz -text
+*.png binary
+*.jpg binary
+*.webp binary

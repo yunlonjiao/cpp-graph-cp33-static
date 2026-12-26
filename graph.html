@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>展品图谱 · CPP</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/graph.css" />
+</head>
+<body>
+  <div class="page graph-page">
+    <header class="topbar">
+      <a class="brand brand-link" href="/" aria-label="返回 CPP 展品搜索">
+        <div class="logo"><img class="logo-mark" src="/logo-mark.svg" alt="" aria-hidden="true" /></div>
+        <div class="brand-copy">
+          <div class="brand-name">
+            <span class="brand-code">CPP</span>
+            <span class="brand-title">展品搜索</span>
+          </div>
+          <div class="brand-sub">EXHIBIT SEARCH</div>
+        </div>
+      </a>
+      <div class="top-status">
+        <span class="status-dot"></span>
+        <span class="status-label">公共图谱</span>
+        <a class="graph-entry back" href="/">返回搜索</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="graph-hero">
+        <div class="panel-watermark" aria-hidden="true">IP</div>
+        <div class="panel-kicker">CPP / PUBLIC GRAPH</div>
+        <h1 class="graph-title">展品图谱</h1>
+            <p class="graph-desc">CP33 公开只读图谱。IP、角色、CP 关系的公共索引，所有人均可查看。</p>
+        <div class="graph-stats" id="graphStats"></div>
+      </section>
+
+      <div class="graph-toolbar">
+        <div class="graph-search">
+          <span class="graph-search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <circle cx="10.5" cy="10.5" r="6.5"></circle>
+              <path d="m15.5 15.5 5.5 5.5"></path>
+            </svg>
+          </span>
+          <input id="graphSearch" type="search" placeholder="搜索 IP、角色、CP 或别名" aria-label="搜索 IP、角色、CP 或别名" />
+        </div>
+              <span class="graph-toolbar-note">公开只读快照</span>
+      </div>
+
+      <div id="graphError" class="graph-error hidden"></div>
+      <div id="undoBar" class="graph-undo hidden" role="status" aria-live="polite">
+        <span id="undoText"></span>
+        <button id="undoBtn" type="button">撤销刚才的添加</button>
+        <button id="undoDismiss" type="button" aria-label="关闭撤销提示">×</button>
+      </div>
+
+      <div class="graph-layout">
+        <div class="graph-main">
+          <div class="graph-section-head">
+            <h2>已入图 IP</h2>
+            <span id="curatedCount" class="graph-section-count"></span>
+          </div>
+          <div id="curatedList" class="ip-grid"></div>
+          <div id="curatedEmpty" class="graph-empty hidden">没有匹配的 IP</div>
+          <div id="curatedPager" class="graph-pager"></div>
+
+          <div class="graph-section-head graph-section-head-second">
+            <h2>标签关键词</h2>
+            <span id="tagCount" class="graph-section-count"></span>
+          </div>
+          <p class="graph-section-note">覆盖全部展品标签，可独立搜索；包含 IP、角色、CP 和未分类关键词。</p>
+          <div class="tag-search-row">
+            <input id="tagSearch" type="search" placeholder="搜索全部标签关键词" aria-label="搜索全部标签关键词" autocomplete="off" />
+          </div>
+          <div id="tagList" class="tag-list"></div>
+          <div id="tagEmpty" class="graph-empty hidden">没有匹配的标签</div>
+
+        </div>
+
+        <aside class="graph-side">
+          <section class="side-panel">
+            <h2>新增 IP</h2>
+            <form id="addIpForm" class="graph-form">
+              <label for="newIpCanonical">IP 名称</label>
+              <input id="newIpCanonical" name="canonical" maxlength="80" placeholder="例如：葬送的芙莉莲" autocomplete="off" />
+              <label for="newIpAliases">别名（可选）</label>
+              <input id="newIpAliases" name="aliases" maxlength="300" placeholder="用逗号分隔，例如：芙莉莲，Frieren" autocomplete="off" />
+              <button type="submit" class="graph-submit">加入图谱</button>
+              <div id="addIpMessage" class="graph-message hidden"></div>
+            </form>
+          </section>
+
+          <section class="side-panel graph-rules">
+            <h2>规则</h2>
+            <p>当前为公开只读快照，不开放编辑。</p>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="footer">
+          <span>CPP 公开展品图谱 · CP33 公开只读快照</span>
+      <span class="footer-sep">/</span>
+          <span>数据来源：AllCPP 公开展品快照</span>
+    </footer>
+  </div>
+
+  <script src="/static-api.js?v=202612261029"></script>
+  <script src="/graph.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CPP 展品搜索</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo"><img class="logo-mark" src="/logo-mark.svg" alt="" aria-hidden="true" /></div>
+        <div class="brand-copy">
+          <div class="brand-name">
+            <span class="brand-code">CPP</span>
+            <span class="brand-title">展品搜索</span>
+          </div>
+          <div class="brand-sub">EXHIBIT SEARCH</div>
+        </div>
+      </div>
+      <div class="top-status">
+        <span class="status-dot"></span>
+        <span id="topStatusText" class="status-label">CP32 公开展品快照</span>
+        <a class="graph-entry" href="/graph.html">图谱</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="search-panel">
+        <div id="panelWatermark" class="panel-watermark" aria-hidden="true">32</div>
+        <div id="panelKicker" class="panel-kicker">CP32 / 展品检索</div>
+
+        <form id="searchForm" class="search-form" autocomplete="off">
+          <div class="field event-field">
+            <label for="eventTrigger">选择漫展</label>
+            <div class="field-control select-control">
+              <button id="eventTrigger" class="event-trigger" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="eventMenu">
+                <span id="eventSelection" class="event-selection">CP32 · 全部展品</span>
+                <span class="field-icon select-icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m5 7.5 5 5 5-5"></path>
+                  </svg>
+                </span>
+              </button>
+              <select id="eventSelect" hidden aria-hidden="true" tabindex="-1"></select>
+            </div>
+          </div>
+
+          <div class="field search-field">
+            <label for="searchInput">搜索展品</label>
+            <div class="field-control search-control">
+              <span class="field-icon search-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                  <circle cx="10.5" cy="10.5" r="6.5"></circle>
+                  <path d="m15.5 15.5 5.5 5.5"></path>
+                </svg>
+              </span>
+              <input id="searchInput" name="q" type="search"
+                     placeholder="搜索原作、角色、CP、标签、展品名或简介" aria-label="搜索展品" />
+              <button id="clearInput" class="clear-input" type="button" aria-label="清空搜索">
+                <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                  <path d="m5 5 10 10M15 5 5 15"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <button id="searchBtn" class="search-btn" type="submit">搜索</button>
+        </form>
+
+        <div class="search-hint">
+          <span>支持圈内叫法、角色名、CP 名与作品名</span>
+          <span>数据来自 AllCPP 公开展示</span>
+        </div>
+      </section>
+
+      <section id="resultsSection" class="results-section" aria-live="polite">
+        <div class="results-head">
+          <div>
+            <div class="eyebrow">CP32 · 公开展品</div>
+            <div class="title-row">
+              <h2 id="resultTitle">全部展品</h2>
+              <span id="countPill" class="count-pill">加载中</span>
+            </div>
+          </div>
+          <div class="head-actions">
+            <button id="exportBtn" class="export-btn" type="button" disabled>导出清单</button>
+          </div>
+        </div>
+
+        <div id="facets" class="facets"></div>
+
+        <div id="errorBox" class="error-box hidden"></div>
+        <div id="cards" class="cards"></div>
+
+        <div id="empty" class="empty hidden">
+          <div class="empty-mark">⌕</div>
+          <div class="empty-title">没有找到匹配的展品</div>
+          <div class="empty-sub">换个更宽的关键词，或检查一下圈内叫法。</div>
+        </div>
+
+        <div id="loadMoreWrap" class="load-more-wrap hidden">
+          <button id="loadMoreBtn" class="load-more-btn" type="button">加载更多</button>
+          <span id="prefetchHint" class="prefetch-hint"></span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span id="footerSnapshot">AllCPP 公开展品快照 · 检索引擎 · 封面与简介按需读取展品页</span>
+      <span class="footer-sep">/</span>
+      <span>结果集不做分页截断，导出导出全部命中</span>
+    </footer>
+  </div>
+
+  <div id="eventMenu" class="event-menu" role="listbox" aria-label="选择漫展" hidden></div>
+
+  <script src="/static-api.js?v=202612261029"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
