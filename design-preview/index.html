@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>CP33 · 微信小程序设计预览</title>
+<style>
+:root {
+  --bg: #ede5d4;
+  --bg-deep: #e6dcc6;
+  --ink: #1f3a2e;
+  --forest: #21483a;
+  --muted: #6f776b;
+  --gold: #9a6b1f;
+  --card: #fffdf8;
+  --line: #d9ccb3;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: radial-gradient(1200px 600px at 85% -10%, #f7f0e1 0%, transparent 60%), var(--bg);
+  color: var(--ink);
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+}
+header {
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 44px 36px 0;
+}
+.eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.eyebrow::before {
+  content: "";
+  width: 26px;
+  height: 1px;
+  background: var(--gold);
+  opacity: .7;
+}
+h1 {
+  font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  font-weight: 700;
+  font-size: clamp(32px, 4vw, 52px);
+  line-height: 1.15;
+  margin: 12px 0 26px;
+  letter-spacing: .02em;
+}
+.topline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 24px;
+  margin-bottom: 28px;
+}
+.tabs {
+  display: inline-flex;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 253, 248, .55);
+  gap: 2px;
+}
+.tabs button {
+  border: 0;
+  background: transparent;
+  color: #56675b;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 10px 22px;
+  border-radius: 999px;
+  cursor: pointer;
+  line-height: 1.2;
+  transition: background .18s ease, color .18s ease;
+}
+.tabs button:hover { color: var(--forest); }
+.tabs button[aria-pressed="true"] {
+  background: var(--forest);
+  color: #fff8e8;
+  box-shadow: 0 5px 14px rgba(33, 72, 58, .22);
+}
+.tabs button:focus-visible,
+.shot:focus-visible,
+.lightbox button:focus-visible,
+.boardlink:focus-visible {
+  outline: 3px solid #d7a447;
+  outline-offset: 3px;
+}
+main {
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 0 36px;
+}
+.group { margin: 0 0 46px; }
+.group[hidden] { display: none; }
+.group-head {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding: 0 2px 16px;
+  border-bottom: 1px solid #cdbfa3;
+  margin-bottom: 26px;
+}
+.group-head h2 {
+  font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  font-size: 24px;
+  margin: 0;
+}
+.group-head .range {
+  color: var(--muted);
+  font-size: 12.5px;
+  letter-spacing: .08em;
+}
+.group-head .board {
+  margin-left: auto;
+  color: var(--forest);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(33, 72, 58, .35);
+  padding-bottom: 2px;
+}
+.shots {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 30px);
+  align-items: start;
+}
+.group[data-group="v2"] .shots {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 900px;
+}
+body[data-tab="v2"] .group[data-group="v2"] .shots { margin: 0 auto; }
+.shot {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: zoom-in;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+  text-align: left;
+  color: inherit;
+  font: inherit;
+  border-radius: 32px;
+  min-width: 0;
+}
+.shot .frame {
+  display: block;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 22px 44px -18px rgba(36, 45, 35, .42), 0 2px 0 rgba(255, 255, 255, .55) inset;
+  background: #122a22;
+  aspect-ratio: 880 / 1840;
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.shot:hover .frame {
+  transform: translateY(-4px);
+  box-shadow: 0 30px 52px -20px rgba(36, 45, 35, .48);
+}
+.shot .frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.shot figcaption, .shot .cap {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 0 6px;
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.shot .num {
+  font-size: 12px;
+  letter-spacing: .06em;
+  color: var(--gold);
+  font-weight: 800;
+}
+footer {
+  max-width: 1480px;
+  margin: 8px auto 0;
+  padding: 20px 36px 42px;
+  border-top: 1px solid #cdbfa3;
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.8;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 20px;
+}
+/* lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(15, 30, 24, .93);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  gap: 12px;
+}
+.lightbox[hidden] { display: none; }
+.lightbox .stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(8px, 3vw, 40px);
+  max-height: calc(100vh - 104px);
+  width: 100%;
+}
+.lightbox img {
+  display: block;
+  height: min(calc(100vh - 118px), 900px);
+  max-width: min(92vw, 640px);
+  width: auto;
+  border-radius: 26px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, .5);
+  background: #122a22;
+  object-fit: contain;
+}
+.lightbox .arrow, .lightbox .close {
+  border: 1px solid rgba(255, 249, 232, .28);
+  background: rgba(255, 249, 232, .08);
+  color: #fff9e8;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font: inherit;
+  border-radius: 999px;
+  transition: background .15s ease;
+}
+.lightbox .arrow { flex: 0 0 auto; width: 48px; height: 48px; font-size: 22px; }
+.lightbox .arrow:hover, .lightbox .close:hover { background: rgba(255, 249, 232, .18); }
+.lightbox .close {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  width: 44px;
+  height: 44px;
+  font-size: 26px;
+  line-height: 1;
+  z-index: 1;
+}
+.lightbox .meta {
+  color: #f5e8c9;
+  font-size: 14px;
+  letter-spacing: .04em;
+  text-align: center;
+  padding: 0 14px;
+}
+.lightbox .meta b { color: #f3c568; margin-right: 8px; }
+@media (max-width: 1180px) {
+  .shots { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .group[data-group="v2"] .shots { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 860px) {
+  header { padding: 30px 18px 0; }
+  main { padding: 0 18px; }
+  footer { padding: 18px 18px 36px; }
+  .topline { align-items: flex-start; flex-direction: column; }
+  .shots, .group[data-group="v2"] .shots {
+    max-width: none;
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 6px 4px 24px;
+    margin: -6px -4px 0;
+    scrollbar-width: thin;
+  }
+  .shot { flex: 0 0 min(72vw, 310px); scroll-snap-align: center; }
+  .group-head { flex-wrap: wrap; }
+  .group-head .board { margin-left: 0; }
+  .lightbox .arrow { width: 38px; height: 38px; }
+  .lightbox img { height: auto; max-height: calc(100vh - 190px); max-width: 78vw; }
+  .lightbox .stage { gap: 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body data-tab="all">
+<header>
+  <div class="eyebrow">CP33 · 微信小程序</div>
+  <div class="topline">
+    <h1>设计预览</h1>
+    <div class="tabs" role="group" aria-label="切换版本">
+      <button type="button" data-tab="all" aria-pressed="true">全部 8 屏</button>
+      <button type="button" data-tab="v1" aria-pressed="false">V1 基础五屏</button>
+      <button type="button" data-tab="v2" aria-pressed="false">V2 增补三屏</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="group" data-group="v1" aria-label="V1 基础五屏">
+    <div class="group-head">
+      <h2>基础界面</h2><span class="range">01 — 05</span>
+      <a class="board" href="screens/v1-board.png" target="_blank" rel="noopener">五屏总览图 ↗</a>
+    </div>
+    <div class="shots">
+      <button type="button" class="shot" data-src="screens/01-home.png" data-title="首页 · 找展品" data-num="01"><span class="frame"><img src="screens/01-home.png" alt="首页 · 找展品" loading="eager"></span><span class="cap"><span class="num">01</span>首页 · 找展品</span></button>
+      <button type="button" class="shot" data-src="screens/02-results.png" data-title="搜索结果 · 筛选与收藏" data-num="02"><span class="frame"><img src="screens/02-results.png" alt="搜索结果" loading="lazy"></span><span class="cap"><span class="num">02</span>搜索结果 · 筛选与收藏</span></button>
+      <button type="button" class="shot" data-src="screens/03-detail.png" data-title="展品详情 · 摊位与简介" data-num="03"><span class="frame"><img src="screens/03-detail.png" alt="展品详情" loading="lazy"></span><span class="cap"><span class="num">03</span>展品详情 · 摊位与简介</span></button>
+      <button type="button" class="shot" data-src="screens/04-list.png" data-title="逛展清单 · 排好顺序" data-num="04"><span class="frame"><img src="screens/04-list.png" alt="逛展清单" loading="lazy"></span><span class="cap"><span class="num">04</span>逛展清单 · 排好顺序</span></button>
+      <button type="button" class="shot" data-src="screens/05-map.png" data-title="场馆地图" data-num="05"><span class="frame"><img src="screens/05-map.png" alt="场馆地图" loading="lazy"></span><span class="cap"><span class="num">05</span>场馆地图</span></button>
+    </div>
+  </section>
+  <section class="group" data-group="v2" aria-label="V2 增补三屏">
+    <div class="group-head">
+      <h2>现场与存储</h2><span class="range">06 — 08</span>
+      <a class="board" href="screens/v2-board.png" target="_blank" rel="noopener">三屏总览图 ↗</a>
+    </div>
+    <div class="shots">
+      <button type="button" class="shot" data-src="screens/06-onsite.png" data-title="现场模式" data-num="06"><span class="frame"><img src="screens/06-onsite.png" alt="现场模式" loading="lazy"></span><span class="cap"><span class="num">06</span>现场模式</span></button>
+      <button type="button" class="shot" data-src="screens/07-updates.png" data-title="清单更新" data-num="07"><span class="frame"><img src="screens/07-updates.png" alt="清单更新" loading="lazy"></span><span class="cap"><span class="num">07</span>清单更新</span></button>
+      <button type="button" class="shot" data-src="screens/08-storage.png" data-title="离线与存储" data-num="08"><span class="frame"><img src="screens/08-storage.png" alt="离线与存储" loading="lazy"></span><span class="cap"><span class="num">08</span>离线与存储</span></button>
+    </div>
+  </section>
+</main>
+<footer>
+  <span>点击任意界面放大 · 左右方向键切换 · Esc 关闭</span>
+  <span>CP33 · 逛展小程序设计预览</span>
+</footer>
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="界面放大预览">
+  <button type="button" class="close" aria-label="关闭">×</button>
+  <div class="stage">
+    <button type="button" class="arrow prev" aria-label="上一张">‹</button>
+    <img id="lightboxImg" alt="">
+    <button type="button" class="arrow next" aria-label="下一张">›</button>
+  </div>
+  <div class="meta"><b id="lightboxNum"></b><span id="lightboxTitle"></span></div>
+</div>
+<script>
+(function () {
+  var body = document.body;
+  var tabButtons = Array.prototype.slice.call(document.querySelectorAll('.tabs button'));
+  var allShots = Array.prototype.slice.call(document.querySelectorAll('.shot'));
+  var lightbox = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lightboxImg');
+  var lbNum = document.getElementById('lightboxNum');
+  var lbTitle = document.getElementById('lightboxTitle');
+  var visible = [];
+  var cur = 0;
+
+  function applyTab(tab) {
+    body.setAttribute('data-tab', tab);
+    tabButtons.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-tab') === tab ? 'true' : 'false'); });
+    document.querySelectorAll('.group').forEach(function (g) {
+      g.hidden = tab !== 'all' && g.getAttribute('data-group') !== tab;
+    });
+    visible = allShots.filter(function (s) { return !s.closest('.group').hidden; });
+  }
+  tabButtons.forEach(function (b) { b.addEventListener('click', function () { applyTab(b.getAttribute('data-tab')); }); });
+
+  function show(i) {
+    if (!visible.length) return;
+    cur = (i + visible.length) % visible.length;
+    var s = visible[cur];
+    lbImg.src = s.getAttribute('data-src');
+    lbImg.alt = s.getAttribute('data-title');
+    lbNum.textContent = (cur + 1) + ' / ' + visible.length + ' · ' + s.getAttribute('data-num');
+    lbTitle.textContent = s.getAttribute('data-title');
+  }
+  function open(s) {
+    visible = allShots.filter(function (x) { return !x.closest('.group').hidden; });
+    var idx = visible.indexOf(s);
+    show(idx < 0 ? 0 : idx);
+    lightbox.hidden = false;
+    document.documentElement.style.overflow = 'hidden';
+    lightbox.querySelector('.close').focus();
+  }
+  function close() {
+    lightbox.hidden = true;
+    document.documentElement.style.overflow = '';
+    if (visible[cur]) visible[cur].focus();
+  }
+  allShots.forEach(function (s) { s.addEventListener('click', function () { open(s); }); });
+  lightbox.querySelector('.close').addEventListener('click', close);
+  lightbox.querySelector('.prev').addEventListener('click', function () { show(cur - 1); });
+  lightbox.querySelector('.next').addEventListener('click', function () { show(cur + 1); });
+  lightbox.addEventListener('click', function (e) { if (e.target === lightbox) close(); });
+  document.addEventListener('keydown', function (e) {
+    if (lightbox.hidden) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(cur - 1);
+    else if (e.key === 'ArrowRight') show(cur + 1);
+  });
+  var touchX = null;
+  lightbox.addEventListener('touchstart', function (e) { touchX = e.changedTouches[0].clientX; }, { passive: true });
+  lightbox.addEventListener('touchend', function (e) {
+    if (touchX == null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (Math.abs(dx) > 48) show(cur + (dx < 0 ? 1 : -1));
+  }, { passive: true });
+  visible = allShots;
+})();
+</script>
+</body>
+</html>

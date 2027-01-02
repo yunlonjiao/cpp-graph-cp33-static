@@ -1,0 +1,4 @@
+/static-data/cp33/*
+  Cache-Control: public, max-age=3600
+/static-api.js
+  Cache-Control: public, max-age=300

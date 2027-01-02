@@ -1,0 +1,68 @@
+name: Refresh CP33 data
+
+on:
+  schedule:
+    # Every 30 minutes. Change to "17 * * * *" for hourly updates.
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: cp33-refresh
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch new CP33 listings and rebuild static data
+        run: python scripts/refresh_cp33.py
+      - name: Detect changes
+        id: changes
+        run: |
+          if git diff --quiet; then
+            echo "changed=0" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=1" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Commit refreshed static snapshot
+        if: steps.changes.outputs.changed == '1'
+        run: |
+          git config user.name "cp33-refresh-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Keep the data snapshot as a single rolling commit so 30-minute
+          # refreshes do not grow the repository history by ~35MB each time.
+          git checkout --orphan snapshot-update
+          git add -A
+          git commit -m "Auto refresh CP33 snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
+          git branch -M main
+          git push --force origin main
+      - name: Prepare Cloudflare Pages output
+        if: steps.changes.outputs.changed == '1' || github.event_name == 'workflow_dispatch'
+        run: |
+          mkdir -p /tmp/cp33-site
+          cp index.html graph.html app.js graph.js styles.css graph.css logo-mark.svg static-api.js _headers README.md /tmp/cp33-site/
+          cp -r static-data /tmp/cp33-site/
+          cp -r design-preview /tmp/cp33-site/
+      - name: Deploy updated snapshot to Cloudflare Pages
+        if: steps.changes.outputs.changed == '1' || github.event_name == 'workflow_dispatch'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy /tmp/cp33-site --project-name=cpp-graph-cp33 --branch=main --commit-dirty=true
+      - name: Report failed refresh
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "自动刷新失败" --limit 1 | grep -q .; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "CP33 自动刷新失败 $(date -u +%F)" --body "定时刷新或部署失败，请查看运行日志：$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          fi

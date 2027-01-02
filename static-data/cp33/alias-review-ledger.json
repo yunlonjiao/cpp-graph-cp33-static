@@ -1,0 +1,750 @@
+{
+  "generatedAt": "2026-12-21",
+  "policy": "角色/CP需作品内标签证据；IP简称、子系列、双重指代保留宽搜。",
+  "items": [
+    {
+      "name": "老头环",
+      "parent": "艾尔登法环",
+      "tagCount": 21,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "白夜破晓",
+      "parent": "白夜追凶",
+      "tagCount": 9,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "阿尔宙斯",
+      "parent": "宝可梦",
+      "tagCount": 10,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "宝可梦日月",
+      "parent": "宝可梦",
+      "tagCount": 11,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "重返未来",
+      "parent": "重返未来1999",
+      "tagCount": 49,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "曲奇",
+      "parent": "Cookie",
+      "tagCount": 19,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "如鸢",
+      "parent": "代号鸢",
+      "tagCount": 1511,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "沪上刀郎",
+      "parent": "刀剑乱舞",
+      "tagCount": 37,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "盗笔",
+      "parent": "盗墓笔记",
+      "tagCount": 8,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "链锯人",
+      "parent": "电锯人",
+      "tagCount": 8,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "东京食尸鬼",
+      "parent": "东京喰种",
+      "tagCount": 12,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "F1同人",
+      "parent": "F1",
+      "tagCount": 104,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "弗兰肯斯坦",
+      "parent": "Frankenstein",
+      "tagCount": 6,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "sky光遇",
+      "parent": "光遇",
+      "tagCount": 71,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "光·遇",
+      "parent": "光遇",
+      "tagCount": 8,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "光·渊",
+      "parent": "光渊",
+      "tagCount": 3,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "航海王",
+      "parent": "海贼王",
+      "tagCount": 11,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "偶像进行曲",
+      "parent": "ichu",
+      "tagCount": 9,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "金光",
+      "parent": "金光布袋戏",
+      "tagCount": 5,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "舞冰的祈愿",
+      "parent": "金牌得主",
+      "tagCount": 192,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "蓝锁",
+      "parent": "蓝色监狱",
+      "tagCount": 100,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "龙枪传奇",
+      "parent": "龙枪",
+      "tagCount": 6,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "罗小黑",
+      "parent": "罗小黑战记",
+      "tagCount": 365,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "柯南",
+      "parent": "名侦探柯南",
+      "tagCount": 52,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "名柯",
+      "parent": "名侦探柯南",
+      "tagCount": 4,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "魔法纪录",
+      "parent": "魔法少女小圆",
+      "tagCount": 54,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "百变小樱",
+      "parent": "魔卡少女樱",
+      "tagCount": 28,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "库洛魔法使",
+      "parent": "魔卡少女樱",
+      "tagCount": 7,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "舞萌",
+      "parent": "maimai",
+      "tagCount": 47,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "逆转裁判4",
+      "parent": "逆转裁判",
+      "tagCount": 45,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "小排球",
+      "parent": "排球少年",
+      "tagCount": 41,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "霹雳",
+      "parent": "霹雳布袋戏",
+      "tagCount": 20,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "全知",
+      "parent": "全知读者视角",
+      "tagCount": 4,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "全职",
+      "parent": "全职高手",
+      "tagCount": 9,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "时之笛",
+      "parent": "塞尔达传说",
+      "tagCount": 67,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "旷野之息",
+      "parent": "塞尔达传说",
+      "tagCount": 163,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "王国之泪",
+      "parent": "塞尔达传说",
+      "tagCount": 225,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "马娘",
+      "parent": "赛马娘",
+      "tagCount": 7,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "三体电视剧",
+      "parent": "三体",
+      "tagCount": 17,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "生化危机4",
+      "parent": "生化危机",
+      "tagCount": 60,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "绘旅人",
+      "parent": "时空中的绘旅人",
+      "tagCount": 8,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "守望先锋2",
+      "parent": "守望先锋",
+      "tagCount": 5,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "頭七",
+      "parent": "头七怪谈",
+      "tagCount": 47,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "王者",
+      "parent": "王者荣耀",
+      "tagCount": 5,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "瓦罗兰特",
+      "parent": "无畏契约",
+      "tagCount": 196,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "喜羊羊",
+      "parent": "喜羊羊与灰太狼",
+      "tagCount": 232,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "喜灰",
+      "parent": "喜羊羊与灰太狼",
+      "tagCount": 8,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "新神榜",
+      "parent": "新神榜杨戬",
+      "tagCount": 16,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "星露谷",
+      "parent": "星露谷物语",
+      "tagCount": 224,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "燕云",
+      "parent": "燕云十六声",
+      "tagCount": 3,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "楚留香手游",
+      "parent": "一梦江湖",
+      "tagCount": 14,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "百闻牌",
+      "parent": "阴阳师",
+      "tagCount": 11,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "银他妈",
+      "parent": "银魂",
+      "tagCount": 4,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "麻糬小狗",
+      "parent": "原创",
+      "tagCount": 61,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "奶牛猫",
+      "parent": "原创",
+      "tagCount": 55,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "虎皮喵一家",
+      "parent": "原创",
+      "tagCount": 42,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "琉璃火花",
+      "parent": "原创",
+      "tagCount": 50,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "咒回",
+      "parent": "咒术回战",
+      "tagCount": 22,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "八方旅人2",
+      "parent": "八方旅人",
+      "tagCount": 38,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "电影八仙",
+      "parent": "八仙！",
+      "tagCount": 38,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "电影镖人",
+      "parent": "镖人",
+      "tagCount": 5,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "出道死",
+      "parent": "不出道就完蛋了",
+      "tagCount": 22,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "刺客信条3",
+      "parent": "刺客信条",
+      "tagCount": 18,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "刺客信条2",
+      "parent": "刺客信条",
+      "tagCount": 18,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "动森",
+      "parent": "动物森友会",
+      "tagCount": 166,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "斗龙战士1",
+      "parent": "斗龙战士",
+      "tagCount": 5,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "防风少年",
+      "parent": "防风铃",
+      "tagCount": 75,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "怪谈上班",
+      "parent": "怪谈降临也得上班",
+      "tagCount": 102,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "怪谈出勤",
+      "parent": "怪谈降临也得上班",
+      "tagCount": 69,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "花亦山",
+      "parent": "花亦山心之月",
+      "tagCount": 12,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "金卡姆",
+      "parent": "黄金神威",
+      "tagCount": 70,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "饼干人王国",
+      "parent": "姜饼人王国",
+      "tagCount": 9,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "电视剧狂飙",
+      "parent": "狂飙",
+      "tagCount": 4,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "日本历史",
+      "parent": "历史同人",
+      "tagCount": 5,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "流浪地球二",
+      "parent": "流浪地球",
+      "tagCount": 5,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "畅梦人",
+      "parent": "路易斯安那系列",
+      "tagCount": 34,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "莫索里哀",
+      "parent": "莫索里哀的圣职者",
+      "tagCount": 11,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "人中之龙",
+      "parent": "如龙",
+      "tagCount": 72,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "如龙7",
+      "parent": "如龙",
+      "tagCount": 13,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "圣斗士",
+      "parent": "圣斗士星矢",
+      "tagCount": 81,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "冥王神话",
+      "parent": "圣斗士星矢",
+      "tagCount": 31,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "新水浒传",
+      "parent": "水浒传",
+      "tagCount": 4,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "爆走兄弟",
+      "parent": "四驱兄弟",
+      "tagCount": 23,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "探险活宝",
+      "parent": "探险时光",
+      "tagCount": 40,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "蛙祭",
+      "parent": "蛙徒的祭典",
+      "tagCount": 11,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "新网球王子",
+      "parent": "网球王子",
+      "tagCount": 59,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "小花仙动画",
+      "parent": "小花仙",
+      "tagCount": 6,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "彩虹小马",
+      "parent": "小马宝莉",
+      "tagCount": 219,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "逃离方块",
+      "parent": "锈湖",
+      "tagCount": 11,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "法红黑",
+      "parent": "摇滚红与黑",
+      "tagCount": 12,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "法扎",
+      "parent": "摇滚莫扎特",
+      "tagCount": 58,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "代号砰砰",
+      "parent": "夜幕之下",
+      "tagCount": 77,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "春环",
+      "parent": "樱兰高校男公关部",
+      "tagCount": 4,
+      "decision": "keep_broad",
+      "reason": "经复核属于IP别名、子系列/篇章名或作品名与角色名双重指代；保留IP级检索，不收窄为角色。",
+      "reviewedAt": "2026-12-21"
+    }
+  ]
+}
